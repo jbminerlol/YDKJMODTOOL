@@ -1,6 +1,4 @@
-# YDKJ Mod Tool
-
-**JBMinerlol made this tool.**
+"# YDKJ Mod Tool
 
 A Windows modding tool for the original *You Don't Know Jack* CD-ROM games: Vol. 1 XL, Sports,
 Vol. 2, Movies, Television and Vol. 3. It makes a modded copy of a game, lets you change its
@@ -79,4 +77,5 @@ The tool tests itself against your installed games from the command line (`dotne
 | `Core/Fonts.cs` | Vol. 1 / Sports TrueType fonts |
 | `Core/ModCheck.cs`, `Core/BlankGame.cs` | crash checks and repairs; games from scratch |
 | `UI/` | the WinForms pages |
-| `Program.cs` | start-up and the command-line checks |
+| `Program.cs` | start-up and the command-line checks |"
+-Claude Opus 5.5, I thought of this tool...
