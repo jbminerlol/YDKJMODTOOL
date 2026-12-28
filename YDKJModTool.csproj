@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>YDKJModTool</AssemblyName>
+    <RootNamespace>YDKJModTool</RootNamespace>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <Version>1.0.0</Version>
+    <Product>YDKJ Mod Tool</Product>
+    <Authors>JBMinerlol</Authors>
+    <Company>JBMinerlol</Company>
+    <Copyright>JBMinerlol made this tool</Copyright>
+    <Description>YDKJ Mod Tool - JBMinerlol made this tool</Description>
+    <AssemblyTitle>YDKJ Mod Tool - JBMinerlol made this tool</AssemblyTitle>
+    <NoWarn>$(NoWarn);WFO1000;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="YDKJ Mod Tool.bat" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
